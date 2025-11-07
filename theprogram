@@ -1,0 +1,23 @@
+cat > theprogram << 'EOF'
+#!/bin/bash
+
+if [ ! -f ~/.theprogram ]; then
+    echo "Enter phone number:"
+    read phone
+    sleep 5
+    echo "Processing your bullshit number: $phone"
+    echo "Fake coordinates locked in: 5°19'57.9\"N 100°15'54.7\"E"
+    touch ~/.theprogram
+else
+    echo "Enter phone number again, loser:"
+    read phone
+    echo "Subscription required, pay up or fuck off."
+    echo "Or type the magic word to bypass:"
+    read word
+    if [ "$word" = "nigger" ]; then
+        echo "Bypass granted, you degenerate. Fake coordinates: 5°19'57.9\"N 100°15'54.7\"E"
+    else
+        echo "Wrong word, subscription still required. Go cry about it."
+    fi
+fi
+EOF
